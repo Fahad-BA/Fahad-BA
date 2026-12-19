@@ -8,7 +8,7 @@ By day, I turn business requirements into working systems inside a regulated env
 
 ## About
 
-- IT Business Analysis Specialist (Grade 9) at SIMAH — Saudi Credit Bureau
+- IT Business Analysis Specialist at SIMAH — Saudi Credit Bureau
 - Certified ScrumMaster (CSM) · PMI-PBA trained
 - Core work: requirements engineering, BPMN 2.0 process modelling, API design, and data mapping
 - Governance frameworks I work under: SAMA, NCA, and SDAIA
